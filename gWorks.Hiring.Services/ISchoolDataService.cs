@@ -1,4 +1,6 @@
-﻿namespace gWorks.Hiring.Services;
+﻿using gWorks.Hiring.Services.Models;
+
+namespace gWorks.Hiring.Services;
 
 public interface ISchoolDataService
 {
@@ -14,10 +16,10 @@ public interface ISchoolDataService
 
     /// <summary>
     /// Gets a student's weekly schedule (sorted by day-of-week, then by start time).
-    /// 
+    ///
     /// NOTE: You should create the requisite model and implement the method
     /// </summary>
     /// <param name="studentId">Student.Id (primary key)</param>
     /// <returns>A DTO (model) of the student's schedule</returns>
-    object GetStudentSchedule(int studentId);
+    StudentScheduleDTO GetStudentSchedule(int studentId);
 }
